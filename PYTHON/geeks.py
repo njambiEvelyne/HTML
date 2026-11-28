@@ -232,3 +232,8 @@ print(a)
 
 b = ["apple", "banana"]
 print(b)
+
+# Append
+a = [1, 2]
+a.append(3)
+print(a)
