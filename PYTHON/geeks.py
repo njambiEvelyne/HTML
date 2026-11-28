@@ -226,3 +226,9 @@ print(s.strip())
 
 s = "Python is fun"
 print(s.replace("fun", "awesome"))
+
+a = [1, 2, 3]
+print(a)
+
+b = ["apple", "banana"]
+print(b)
