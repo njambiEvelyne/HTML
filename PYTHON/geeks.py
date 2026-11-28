@@ -237,3 +237,7 @@ print(b)
 a = [1, 2]
 a.append(3)
 print(a)
+
+a = [1, 3]
+a.insert(1, 2)
+print(a)
