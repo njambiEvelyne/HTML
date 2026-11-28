@@ -100,21 +100,19 @@ def greet():
     print("Hello, World!")
 greet()
 
-# def welcome(name):
-#     print(f"Hello {name}")
+# Add a decorator to the welcome function
+def upgrade_decorator(func):
+    def wrapper(*args, **kwargs):
+        print("This is an upgraded version for the site")
+        func(*args, **kwargs)
+        print("You can now interact with the premium content in the freemium version for this month!")
+    return wrapper
 
-# Add a desorator to the welcome function
-# def decorator(func):
-#     def wrapper():
-#         print("This is an upgraded version for the site")
-#         func()
-#         print("You can now interact with the premium content in the freemium version for this month!")
-#     return wrapper
-# @decorator 
-# def welcome(name):
-#     print(f"Hello {name}")
-    
-# welcome("Njambi")
+@upgrade_decorator
+def welcome(name):
+    print(f"Hello {name}")
+
+welcome("Njambi")
 
 # Assigning a function to a variable
 def greet(n):
@@ -217,3 +215,8 @@ print(s)
 s = '''I'm a 
 Geek'''
 print(s)
+
+# String methods
+s = "Hello World"
+print(s.upper())
+print(s.lower())
