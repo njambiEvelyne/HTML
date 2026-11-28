@@ -220,3 +220,9 @@ print(s)
 s = "Hello World"
 print(s.upper())
 print(s.lower())
+# Strip() method
+s = "   ABC   "
+print(s.strip())    
+
+s = "Python is fun"
+print(s.replace("fun", "awesome"))
