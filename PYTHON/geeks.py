@@ -241,3 +241,7 @@ print(a)
 a = [1, 3]
 a.insert(1, 2)
 print(a)
+
+a = [1, 2]
+a.extend([3, 4])
+print(a)
