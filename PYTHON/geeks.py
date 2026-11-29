@@ -245,3 +245,9 @@ print(a)
 a = [1, 2]
 a.extend([3, 4])
 print(a)
+
+a = {"x": 1, "y": 2}
+print(a)
+
+b = dict(name="Sam", age=20)
+print(b)
