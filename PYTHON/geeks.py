@@ -251,3 +251,7 @@ print(a)
 
 b = dict(name="Sam", age=20)
 print(b)
+
+d = {"a": 1, "b": 2}
+del d["a"]
+print(d)
