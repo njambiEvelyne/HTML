@@ -1,19 +1,14 @@
-secret_word ="giraffe"
-guess =""
+SECRET_WORD = "giraffe"
+MAX_GUESSES = 3
+
+guess = ""
 guess_count = 0
-guess_limit =3
-out_of_guesses = False
 
-while guess != secret_word and not(out_of_guesses):
-  if guess_count < guess_limit:
-      guess = input("Enter guess:  ")
-      guess_count +=1
-  else:
-     out_of_guesses = True
+while guess.lower() != SECRET_WORD and guess_count < MAX_GUESSES:
+    guess = input("Enter guess: ")
+    guess_count += 1
 
-  
-if(out_of_guesses):
-   print("Out of Guesses, YOU LOSE!")
-else:   
-  print("You win!")
- 
+if guess.lower() == SECRET_WORD:
+    print("You win!")
+else:
+    print("Out of guesses, you lose!")
