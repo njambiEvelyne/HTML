@@ -59,26 +59,19 @@ def ask_replay():
         print("Please enter Y or N.")
 
 
-print_rules()
-
-while True:
-
+def play_round():
     choice = get_user_choice()
-
-    # User choice
     user_choice = get_choice_name(choice)
 
     print("\nUser choice is:", user_choice)
     print("Now it's Computer's Turn...")
 
-    # Computer choice
     comp_choice = get_computer_choice()
     computer_choice = get_choice_name(comp_choice)
 
     print("Computer choice is:", computer_choice)
     print(user_choice, "vs", computer_choice)
 
-    # Determine winner
     outcome = determine_winner(choice, comp_choice)
     if outcome == OUTCOME_TIE:
         print("<== It's a Tie! ==>")
@@ -87,10 +80,16 @@ while True:
     else:
         print("<== Computer Wins! ==>")
 
-    # Play again
-    if not ask_replay():
-        break
 
-    print()
+def main():
+    print_rules()
+    while True:
+        play_round()
+        if not ask_replay():
+            break
+        print()
+    print("\nThanks for playing!")
 
-print("\nThanks for playing!")
+
+if __name__ == "__main__":
+    main()
