@@ -31,9 +31,11 @@ def get_computer_choice():
     return random.randint(1, 3)
 
 
-print_rules()
+def get_choice_name(index):
+    return CHOICES[index - 1]
 
-choices = list(CHOICES)
+
+print_rules()
 
 while True:
 
@@ -53,14 +55,14 @@ while True:
         choice = int(input("Please enter a valid choice (1-3): "))
 
     # User choice
-    user_choice = choices[choice - 1]
+    user_choice = get_choice_name(choice)
 
     print("\nUser choice is:", user_choice)
     print("Now it's Computer's Turn...")
 
     # Computer choice
     comp_choice = get_computer_choice()
-    computer_choice = choices[comp_choice - 1]
+    computer_choice = get_choice_name(comp_choice)
 
     print("Computer choice is:", computer_choice)
     print(user_choice, "vs", computer_choice)
