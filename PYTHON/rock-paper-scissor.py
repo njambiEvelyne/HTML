@@ -27,6 +27,10 @@ def determine_winner(user_choice_idx, comp_choice_idx):
         return OUTCOME_COMPUTER
 
 
+def get_computer_choice():
+    return random.randint(1, 3)
+
+
 print_rules()
 
 choices = list(CHOICES)
@@ -55,7 +59,7 @@ while True:
     print("Now it's Computer's Turn...")
 
     # Computer choice
-    comp_choice = random.randint(1, 3)
+    comp_choice = get_computer_choice()
     computer_choice = choices[comp_choice - 1]
 
     print("Computer choice is:", computer_choice)
