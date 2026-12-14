@@ -37,6 +37,8 @@ def play_game(secret_word=None, max_guesses=MAX_GUESSES):
             return False
 
         guess_count += 1
+        if normalize_guess(guess) != secret_word:
+            print("Hint: the word starts with '{}'.".format(secret_word[0]))
 
     if normalize_guess(guess) == secret_word:
         print("You win!")
