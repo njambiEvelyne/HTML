@@ -23,6 +23,10 @@ def play_game(secret_word=None, max_guesses=MAX_GUESSES):
             print("Please enter a word.")
             continue
 
+        if normalize_guess(guess) == "q":
+            print("Goodbye!")
+            return False
+
         guess_count += 1
 
     if normalize_guess(guess) == secret_word:
