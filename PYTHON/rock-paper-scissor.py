@@ -70,7 +70,7 @@ def play_round():
     computer_choice = get_choice_name(comp_choice)
 
     print("Computer choice is:", computer_choice)
-    print(user_choice, "vs", computer_choice)
+    print(f"{user_choice} vs {computer_choice}")
 
     outcome = determine_winner(choice, comp_choice)
     if outcome == OUTCOME_TIE:
