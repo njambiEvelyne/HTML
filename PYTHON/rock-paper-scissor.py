@@ -46,9 +46,9 @@ def get_user_choice():
             choice = int(input("Enter your choice (1-3): "))
             if 1 <= choice <= 3:
                 return choice
-            print("Please enter a valid choice (1-3).")
+            print("Invalid choice, try again.")
         except ValueError:
-            print("Please enter a valid number.")
+            print("Invalid input, enter a number.")
 
 
 def ask_replay():
