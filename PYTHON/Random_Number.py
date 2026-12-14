@@ -24,6 +24,7 @@ def play_game(secret_word=None, max_guesses=MAX_GUESSES):
 
     guess = ""
     guess_count = 0
+    previous_guesses = set()
 
     while normalize_guess(guess) != secret_word and guess_count < max_guesses:
         remaining = max_guesses - guess_count
@@ -36,6 +37,11 @@ def play_game(secret_word=None, max_guesses=MAX_GUESSES):
             print("Goodbye!")
             return None
 
+        if normalize_guess(guess) in previous_guesses:
+            print("You already guessed that word.")
+            continue
+
+        previous_guesses.add(normalize_guess(guess))
         guess_count += 1
         if normalize_guess(guess) != secret_word:
             print("Hint: the word starts with '{}'.".format(secret_word[0]))
