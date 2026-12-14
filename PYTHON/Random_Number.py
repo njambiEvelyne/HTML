@@ -1,3 +1,9 @@
+"""Play a command-line word guessing game.
+
+Run with ``python PYTHON/Random_Number.py``, choose a difficulty, and guess
+the randomly selected word. Enter ``q`` during a round to quit.
+"""
+
 import random
 
 
