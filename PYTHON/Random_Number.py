@@ -44,7 +44,7 @@ def play_game(secret_word=None, max_guesses=MAX_GUESSES):
         print("You win!")
         return True
 
-    print("Out of guesses, you lose!")
+    print("Out of guesses, you lose! The word was '{}'.".format(secret_word))
     return False
 
 
