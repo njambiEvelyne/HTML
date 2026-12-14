@@ -17,7 +17,8 @@ def play_game(secret_word=None, max_guesses=MAX_GUESSES):
     guess_count = 0
 
     while normalize_guess(guess) != secret_word and guess_count < max_guesses:
-        guess = input("Enter guess: ")
+        remaining = max_guesses - guess_count
+        guess = input("Enter guess ({} remaining): ".format(remaining))
         guess_count += 1
 
     if normalize_guess(guess) == secret_word:
