@@ -22,4 +22,5 @@ def play_game(secret_word=SECRET_WORD, max_guesses=MAX_GUESSES):
     return False
 
 
-play_game()
+if __name__ == "__main__":
+    play_game()
