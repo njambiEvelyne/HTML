@@ -3,10 +3,16 @@ import random
 
 WORD_BANK = ("giraffe", "elephant", "penguin", "dolphin", "kangaroo")
 MAX_GUESSES = 3
+DIFFICULTIES = {"easy": 5, "normal": MAX_GUESSES, "hard": 2}
 
 
 def normalize_guess(guess):
     return guess.strip().casefold()
+
+
+def choose_difficulty():
+    choice = input("Choose difficulty (easy, normal, hard): ").strip().casefold()
+    return DIFFICULTIES.get(choice, MAX_GUESSES)
 
 
 def play_game(secret_word=None, max_guesses=MAX_GUESSES):
@@ -38,4 +44,4 @@ def play_game(secret_word=None, max_guesses=MAX_GUESSES):
 
 
 if __name__ == "__main__":
-    play_game()
+    play_game(max_guesses=choose_difficulty())
