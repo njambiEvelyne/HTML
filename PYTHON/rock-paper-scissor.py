@@ -11,6 +11,7 @@ OUTCOME_COMPUTER = "computer"
 
 
 def print_rules():
+    """Print the rules of the game to the console."""
     print("Welcome to Rock-Paper-Scissors!\n")
     print("Winning Rules:")
     print("Rock vs Paper -> Paper wins")
