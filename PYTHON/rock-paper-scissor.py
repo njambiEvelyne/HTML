@@ -51,6 +51,14 @@ def get_user_choice():
             print("Please enter a valid number.")
 
 
+def ask_replay():
+    while True:
+        ans = input("\nDo you want to play again? (Y/N): ").strip().lower()
+        if ans in ['y', 'n']:
+            return ans == 'y'
+        print("Please enter Y or N.")
+
+
 print_rules()
 
 while True:
@@ -80,15 +88,7 @@ while True:
         print("<== Computer Wins! ==>")
 
     # Play again
-    while True:
-        ans = input("\nDo you want to play again? (Y/N): ").lower()
-
-        if ans in ['y', 'n']:
-            break
-
-        print("Please enter Y or N.")
-
-    if ans == 'n':
+    if not ask_replay():
         break
 
     print()
