@@ -55,11 +55,14 @@ def play_game(secret_word=None, max_guesses=MAX_GUESSES):
 
 
 def main():
-    max_guesses = choose_difficulty()
-    while play_game(max_guesses=max_guesses) is not None:
-        answer = input("Play again? (y/n): ").strip().casefold()
-        if answer != "y":
-            break
+    try:
+        max_guesses = choose_difficulty()
+        while play_game(max_guesses=max_guesses) is not None:
+            answer = input("Play again? (y/n): ").strip().casefold()
+            if answer != "y":
+                break
+    except EOFError:
+        print("\nGoodbye!")
 
 
 if __name__ == "__main__":
