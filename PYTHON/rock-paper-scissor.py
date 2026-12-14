@@ -1,3 +1,7 @@
+"""A Rock-Paper-Scissors game implemented in Python.
+
+Run this script to play against the computer.
+"""
 import random
 
 CHOICES = ("Rock", "Paper", "Scissors")
