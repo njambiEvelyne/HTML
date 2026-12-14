@@ -20,6 +20,10 @@ def print_rules():
 
 
 def determine_winner(user_choice_idx, comp_choice_idx):
+    """Determine the winner based on choices.
+
+    Returns the outcome constant (tie, user, or computer).
+    """
     if user_choice_idx == comp_choice_idx:
         return OUTCOME_TIE
     elif (
