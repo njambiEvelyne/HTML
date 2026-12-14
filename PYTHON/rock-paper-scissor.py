@@ -1,5 +1,10 @@
 import random
 
+CHOICES = ("Rock", "Paper", "Scissors")
+OUTCOME_TIE = "tie"
+OUTCOME_USER = "user"
+OUTCOME_COMPUTER = "computer"
+
 # Display game rules
 print("Welcome to Rock-Paper-Scissors!\n")
 print("Winning Rules:")
@@ -7,7 +12,7 @@ print("Rock vs Paper -> Paper wins")
 print("Rock vs Scissors -> Rock wins")
 print("Paper vs Scissors -> Scissors wins\n")
 
-choices = ["Rock", "Paper", "Scissors"]
+choices = list(CHOICES)
 
 while True:
 
