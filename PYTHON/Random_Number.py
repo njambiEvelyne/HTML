@@ -34,7 +34,7 @@ def play_game(secret_word=None, max_guesses=MAX_GUESSES):
 
         if normalize_guess(guess) == "q":
             print("Goodbye!")
-            return False
+            return None
 
         guess_count += 1
         if normalize_guess(guess) != secret_word:
@@ -48,5 +48,13 @@ def play_game(secret_word=None, max_guesses=MAX_GUESSES):
     return False
 
 
+def main():
+    max_guesses = choose_difficulty()
+    while play_game(max_guesses=max_guesses) is not None:
+        answer = input("Play again? (y/n): ").strip().casefold()
+        if answer != "y":
+            break
+
+
 if __name__ == "__main__":
-    play_game(max_guesses=choose_difficulty())
+    main()
