@@ -14,6 +14,19 @@ def print_rules():
     print("Paper vs Scissors -> Scissors wins\n")
 
 
+def determine_winner(user_choice_idx, comp_choice_idx):
+    if user_choice_idx == comp_choice_idx:
+        return OUTCOME_TIE
+    elif (
+        (user_choice_idx == 1 and comp_choice_idx == 3) or
+        (user_choice_idx == 2 and comp_choice_idx == 1) or
+        (user_choice_idx == 3 and comp_choice_idx == 2)
+    ):
+        return OUTCOME_USER
+    else:
+        return OUTCOME_COMPUTER
+
+
 print_rules()
 
 choices = list(CHOICES)
@@ -49,16 +62,11 @@ while True:
     print(user_choice, "vs", computer_choice)
 
     # Determine winner
-    if choice == comp_choice:
+    outcome = determine_winner(choice, comp_choice)
+    if outcome == OUTCOME_TIE:
         print("<== It's a Tie! ==>")
-
-    elif (
-        (choice == 1 and comp_choice == 3) or
-        (choice == 2 and comp_choice == 1) or
-        (choice == 3 and comp_choice == 2)
-    ):
+    elif outcome == OUTCOME_USER:
         print("<== User Wins! ==>")
-
     else:
         print("<== Computer Wins! ==>")
 
