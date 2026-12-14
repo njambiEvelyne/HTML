@@ -1,4 +1,7 @@
-SECRET_WORD = "giraffe"
+import random
+
+
+WORD_BANK = ("giraffe", "elephant", "penguin", "dolphin", "kangaroo")
 MAX_GUESSES = 3
 
 
@@ -6,7 +9,10 @@ def normalize_guess(guess):
     return guess.strip().casefold()
 
 
-def play_game(secret_word=SECRET_WORD, max_guesses=MAX_GUESSES):
+def play_game(secret_word=None, max_guesses=MAX_GUESSES):
+    if secret_word is None:
+        secret_word = random.choice(WORD_BANK)
+
     guess = ""
     guess_count = 0
 
