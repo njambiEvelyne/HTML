@@ -28,7 +28,7 @@ def determine_winner(user_choice_idx, comp_choice_idx):
 
 
 def get_computer_choice():
-    return random.randint(1, 3)
+    return random.choice(range(1, 4))
 
 
 def get_choice_name(index):
