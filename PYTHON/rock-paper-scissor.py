@@ -35,24 +35,27 @@ def get_choice_name(index):
     return CHOICES[index - 1]
 
 
-print_rules()
-
-while True:
-
+def get_user_choice():
     print("Choose an option:")
     print("1 - Rock")
     print("2 - Paper")
     print("3 - Scissors")
 
-    # Validate user input
-    try:
-        choice = int(input("Enter your choice: "))
-    except ValueError:
-        print("Please enter a valid number.\n")
-        continue
+    while True:
+        try:
+            choice = int(input("Enter your choice (1-3): "))
+            if 1 <= choice <= 3:
+                return choice
+            print("Please enter a valid choice (1-3).")
+        except ValueError:
+            print("Please enter a valid number.")
 
-    while choice < 1 or choice > 3:
-        choice = int(input("Please enter a valid choice (1-3): "))
+
+print_rules()
+
+while True:
+
+    choice = get_user_choice()
 
     # User choice
     user_choice = get_choice_name(choice)
