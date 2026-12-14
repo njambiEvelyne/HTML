@@ -11,8 +11,11 @@ def normalize_guess(guess):
 
 
 def choose_difficulty():
-    choice = input("Choose difficulty (easy, normal, hard): ").strip().casefold()
-    return DIFFICULTIES.get(choice, MAX_GUESSES)
+    while True:
+        choice = input("Choose difficulty (easy, normal, hard): ").strip().casefold()
+        if choice in DIFFICULTIES:
+            return DIFFICULTIES[choice]
+        print("Please choose easy, normal, or hard.")
 
 
 def play_game(secret_word=None, max_guesses=MAX_GUESSES):
