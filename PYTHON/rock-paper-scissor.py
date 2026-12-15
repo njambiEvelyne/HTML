@@ -53,6 +53,14 @@ def update_score(scores, outcome):
     return scores
 
 
+def format_score(scores):
+    """Format scores dictionary into readable summary string."""
+    user = scores.get(OUTCOME_USER, 0)
+    computer = scores.get(OUTCOME_COMPUTER, 0)
+    ties = scores.get(OUTCOME_TIE, 0)
+    return f"Score -> User: {user} | Computer: {computer} | Ties: {ties}"
+
+
 def get_user_choice():
     """Prompt user to select an option (1-3) and return valid choice index."""
     print("Choose an option:")
