@@ -46,6 +46,13 @@ def get_choice_name(index):
     return CHOICES[index - 1]
 
 
+def update_score(scores, outcome):
+    """Update score dictionary based on round outcome."""
+    if outcome in scores:
+        scores[outcome] += 1
+    return scores
+
+
 def get_user_choice():
     """Prompt user to select an option (1-3) and return valid choice index."""
     print("Choose an option:")
