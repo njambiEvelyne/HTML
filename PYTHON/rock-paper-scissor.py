@@ -61,20 +61,32 @@ def get_user_choice():
             print("Invalid choice, try again.")
         except ValueError:
             print("Invalid input, enter a number.")
+        except EOFError:
+            print("\nExiting game.")
+            return None
 
 
 def ask_replay():
     """Prompt user whether to play another round. Returns True for yes, False for no."""
     while True:
-        ans = input("\nDo you want to play again? (Y/N): ").strip().lower()
-        if ans in ['y', 'n']:
-            return ans == 'y'
-        print("Please enter Y or N.")
+        try:
+            ans = input("\nDo you want to play again? (Y/N): ").strip().lower()
+            if ans in ['y', 'n']:
+                return ans == 'y'
+            print("Please enter Y or N.")
+        except EOFError:
+            return False
 
 
 def play_round():
-    """Execute a single round of Rock-Paper-Scissors."""
+    """Execute a single round of Rock-Paper-Scissors.
+
+    Returns the outcome string, or None if user exited.
+    """
     choice = get_user_choice()
+    if choice is None:
+        return None
+
     user_choice = get_choice_name(choice)
 
     print("\nUser choice is:", user_choice)
@@ -94,13 +106,15 @@ def play_round():
     else:
         print("<== Computer Wins! ==>")
 
+    return outcome
+
 
 def main():
     """Main entry point for playing Rock-Paper-Scissors."""
     print_rules()
     while True:
-        play_round()
-        if not ask_replay():
+        outcome = play_round()
+        if outcome is None or not ask_replay():
             break
         print()
     print("\nThanks for playing!")
