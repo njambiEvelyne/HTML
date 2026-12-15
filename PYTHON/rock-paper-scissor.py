@@ -47,6 +47,7 @@ def get_choice_name(index):
 
 
 def get_user_choice():
+    """Prompt user to select an option (1-3) and return valid choice index."""
     print("Choose an option:")
     print("1 - Rock")
     print("2 - Paper")
@@ -63,6 +64,7 @@ def get_user_choice():
 
 
 def ask_replay():
+    """Prompt user whether to play another round. Returns True for yes, False for no."""
     while True:
         ans = input("\nDo you want to play again? (Y/N): ").strip().lower()
         if ans in ['y', 'n']:
@@ -71,6 +73,7 @@ def ask_replay():
 
 
 def play_round():
+    """Execute a single round of Rock-Paper-Scissors."""
     choice = get_user_choice()
     user_choice = get_choice_name(choice)
 
@@ -93,6 +96,7 @@ def play_round():
 
 
 def main():
+    """Main entry point for playing Rock-Paper-Scissors."""
     print_rules()
     while True:
         play_round()
