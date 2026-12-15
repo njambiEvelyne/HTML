@@ -127,12 +127,22 @@ def play_round():
 def main():
     """Main entry point for playing Rock-Paper-Scissors."""
     print_rules()
+    scores = {OUTCOME_USER: 0, OUTCOME_COMPUTER: 0, OUTCOME_TIE: 0}
+
     while True:
         outcome = play_round()
-        if outcome is None or not ask_replay():
+        if outcome is None:
+            break
+
+        update_score(scores, outcome)
+        print(format_score(scores))
+
+        if not ask_replay():
             break
         print()
-    print("\nThanks for playing!")
+
+    print("\n" + format_score(scores))
+    print("Thanks for playing!")
 
 
 if __name__ == "__main__":
