@@ -90,3 +90,11 @@ body{
   .hero-figure img{height:160px}
   .logo{font-size:1.05rem}
 }
+
+.welcome-page{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  background:linear-gradient(180deg,#f8fbff 0%,var(--bg) 100%);
+}
+.welcome-page main{flex:1}
