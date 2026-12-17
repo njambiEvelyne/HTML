@@ -98,3 +98,17 @@ body{
   background:linear-gradient(180deg,#f8fbff 0%,var(--bg) 100%);
 }
 .welcome-page main{flex:1}
+.welcome-page .header-inner{gap:1rem}
+.welcome-page .nav{flex-wrap:wrap;justify-content:flex-end}
+.welcome-page .nav a{display:block}
+.skip-link{
+  position:absolute;
+  top:0.5rem;
+  left:0.5rem;
+  z-index:10;
+  padding:0.5rem 0.75rem;
+  background:#fff;
+  border-radius:8px;
+  transform:translateY(-150%);
+}
+.skip-link:focus{transform:translateY(0)}
