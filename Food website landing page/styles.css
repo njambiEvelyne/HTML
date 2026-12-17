@@ -122,3 +122,25 @@ body{
   text-transform:uppercase;
 }
 .welcome-page .hero-ctas{flex-wrap:wrap}
+.quick-guide-panel,.notice{
+  padding:1.5rem;
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:0 6px 18px rgba(11,15,25,0.06);
+}
+.quick-guide-form{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:end;
+  gap:0.75rem;
+}
+.quick-guide-form label{font-weight:600}
+.quick-guide-form select{
+  min-width:15rem;
+  padding:0.72rem;
+  color:#081226;
+  background:#fff;
+  border:1px solid #94a3b8;
+  border-radius:8px;
+  font:inherit;
+}
