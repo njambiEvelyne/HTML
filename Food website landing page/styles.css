@@ -144,3 +144,14 @@ body{
   border-radius:8px;
   font:inherit;
 }
+@media (max-width:760px){
+  .welcome-page .header-inner{align-items:flex-start;flex-direction:column}
+  .welcome-page .nav{justify-content:flex-start;gap:0.4rem}
+  .welcome-page .hero{padding:2rem 0}
+  .welcome-page .hero-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .quick-guide-form{align-items:stretch;flex-direction:column}
+  .quick-guide-form select,.quick-guide-form .btn{width:100%}
+  .quick-guide-panel,.notice{padding:1.1rem}
+}
