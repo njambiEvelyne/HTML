@@ -112,3 +112,13 @@ body{
   transform:translateY(-150%);
 }
 .skip-link:focus{transform:translateY(0)}
+.welcome-page .hero{padding:4rem 0 2.5rem}
+.welcome-page .hero h2{font-size:clamp(2rem,5vw,3.25rem);line-height:1.15}
+.welcome-page .eyebrow{
+  color:var(--accent-2);
+  font-size:0.85rem;
+  font-weight:700;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+}
+.welcome-page .hero-ctas{flex-wrap:wrap}
