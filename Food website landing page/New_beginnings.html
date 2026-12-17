@@ -100,5 +100,16 @@
       <a href="index.html#resources">Visit the resources page</a>
     </div>
   </footer>
+  <script>
+    const guideForm = document.querySelector("#quick-guide-form");
+    const guideTopic = document.querySelector("#guide-topic");
+
+    guideForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (guideTopic.value) {
+        window.location.assign(guideTopic.value);
+      }
+    });
+  </script>
 </body>
 </html>
