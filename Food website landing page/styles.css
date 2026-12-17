@@ -134,9 +134,9 @@ body{
   align-items:end;
   gap:0.75rem;
 }
+.quick-guide-choice{display:grid;flex:1;gap:0.35rem;min-width:15rem}
 .quick-guide-form label{font-weight:600}
 .quick-guide-form select{
-  min-width:15rem;
   padding:0.72rem;
   color:#081226;
   background:#fff;
@@ -152,6 +152,7 @@ body{
 }
 @media (max-width:480px){
   .quick-guide-form{align-items:stretch;flex-direction:column}
+  .quick-guide-choice{min-width:0}
   .quick-guide-form select,.quick-guide-form .btn{width:100%}
   .quick-guide-panel,.notice{padding:1.1rem}
 }
